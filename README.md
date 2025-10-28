@@ -2,6 +2,8 @@
 
 A simple and elegant random quote generator built with React and Vite, fetching quotes from the API Ninjas service.
 
+site: https://nicolas4pitz-rand-quote.netlify.app/
+
 ## 🔒 Security Notice
 
 This repository contains an API key that will be **removed and destroyed** after a short period. If you want to clone and use this application, you'll need to obtain your own API key.
