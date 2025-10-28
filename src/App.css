@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #5a2e21, #582238, #204452, #1f5548);
+	background-size: 400% 400%;
+	animation: gradient 15s ease infinite;
+	height: 100vh;
+  padding: 20px;
+}
+
+#quote-box {
+  background: white;
+  border-radius: 10px;
+  padding: 40px 50px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.quote-content {
+  margin-bottom: 30px;
+}
+
+#text {
+  font-size: 1.75rem;
+  color: #333;
+  margin-bottom: 20px;
+  min-height: 100px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+#author {
+  text-align: right;
+  font-size: 1.2rem;
+  color: #666;
+  font-style: italic;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+#tweet-quote,
+#new-quote {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+#tweet-quote {
+  background: #1da1f2;
+  color: white;
+}
+
+#tweet-quote:hover {
+  background: #0d8bd9;
+}
+
+#new-quote {
+  background: #667eea;
+  color: white;
+}
+
+#new-quote:hover {
+  background: #5568d3;
+}
+
+#new-quote:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+
+@keyframes gradient {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}
