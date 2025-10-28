@@ -1,16 +1,67 @@
-# React + Vite
+# Random Quote Machine
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant random quote generator built with React and Vite, fetching quotes from the API Ninjas service.
 
-Currently, two official plugins are available:
+## 🔒 Security Notice
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This repository contains an API key that will be **removed and destroyed** after a short period. If you want to clone and use this application, you'll need to obtain your own API key.
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- Node.js installed on your machine
+- An API key from [API Ninjas](https://api-ninjas.com/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/randQuote.git
+cd randQuote
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Create a `.env` file in the root directory:
+```env
+VITE_API_KEY=your_api_key_here
+```
+
+4. Run the development server:
+```bash
+npm run dev
+```
+
+## 🔑 Getting Your API Key
+
+1. Visit [API Ninjas](https://api-ninjas.com/)
+2. Sign up for a free account
+3. Navigate to your dashboard
+4. Copy your API key
+5. Add it to your `.env` file
+
+## 📝 Features
+
+- Random quote generation
+- Tweet current quote functionality
+- Responsive design
+- Loading states
+- Clean and modern UI
+
+## 🛠️ Built With
+
+- React
+- Vite
+- API Ninjas
+
+## ⚠️ Important
+
+Never commit your `.env` file to version control. Make sure it's listed in your `.gitignore` file.
+
+## 📄 License
+
+This project is open source and available for educational purposes.
